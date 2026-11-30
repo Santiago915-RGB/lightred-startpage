@@ -31,3 +31,7 @@ HomePage.safeSet(newTabURL);
     The files that the extension generates are directed to your downloads folder, this repository contains a bash file that automatically puts these files in the startpage directory to be read, adjust the bash file to your settings. (you need the dunstify program for notifications to get added to your startpage)
   </li>
 </ol>
+
+# xieger-extension syncrony
+You need to install the <a>xiege-extension</a>(exclusive to firefox) via the about:debugging because the extension is awaiting revision, this however is temporal.
+in the meanwhile you need to add this extension everytime you open firefox, or use the firefox developer version to have it on perpetually.
