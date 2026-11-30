@@ -33,5 +33,5 @@ HomePage.safeSet(newTabURL);
 </ol>
 
 # xieger-extension syncrony
-You need to install the <a>xiege-extension</a>(exclusive to firefox) via the about:debugging because the extension is awaiting revision, this however is temporal.
+You need to install the <a href="https://github.com/Santiago915-RGB/xieger">xieger-extension</a>(exclusive to firefox) via the about:debugging because the extension is awaiting revision, this however is temporal.
 in the meanwhile you need to add this extension everytime you open firefox, or use the firefox developer version to have it on perpetually.
